@@ -18,6 +18,6 @@ model_predicted = model.predict(feature_test)
 #Accuracy
 accuracy_model = accuracy_score(target_test,model_predicted)
 #รายงานผล
-print("Accuracy: ",accuracy_model)
+print("Accuracy: ",accuracy_model)  
 print("\nClassification Report:")
 print(classification_report(target_test, model_predicted, target_names=custom_names))
